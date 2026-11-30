@@ -1,16 +1,53 @@
-# kopi_nusantara
+#  Kopi Nusantara
 
-A new Flutter project.
+Aplikasi mobile berbasis **Flutter** berupa daftar menu kedai kopi dalam satu halaman (single screen), dibuat untuk memenuhi tugas mata kuliah Pemrograman Mobile.
 
-## Getting Started
+**Nama:** Neng Nova Siti Fathonah
+**NIM:** 23552011455
 
-This project is a starting point for a Flutter application.
+## Deskripsi
+Kopi Nusantara menampilkan menu kopi, non-kopi, dan makanan dalam bentuk kartu. Pengguna dapat mencari menu, memfilter berdasarkan kategori, menandai menu favorit, dan menambahkan menu ke pesanan. Seluruh data berasal dari data dummy.
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur
+-  Pencarian menu secara langsung
+-  Filter kategori (Semua, Kopi, Non-Kopi, Makanan)
+-  Tandai menu favorit dan filter menu favorit
+-  Tombol tambah pesanan dengan notifikasi
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Widget Flutter yang Digunakan
+- `Container`, `Row`, `Column`, `Stack`
+- `Expanded`, `Flexible`
+- `ListView` (kategori) dan `GridView` (daftar menu)
+- `Image`, `Card/Container` bergaya kartu, `Text`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Kode (Separation of Concerns)
+lib/
+├── main.dart # Titik masuk aplikasi + tema
+├── models/ # Model data (MenuItem)
+├── data/ # Data dummy
+├── providers/ # State management (Provider)
+├── widgets/ # Komponen UI (HeaderBanner, MenuCard, CategoryChips)
+└── screens/ # Halaman utama (HomeScreen)
+
+## State Management
+Menggunakan **Provider** (`ChangeNotifier`) untuk mengelola pencarian, kategori, dan favorit.
+
+## Screenshot
+| Tampilan Awal | Pencarian |
+|---|---|
+| ![Home](screenshots/1-home.png) | ![Search](screenshots/2-search.png) |
+
+| Filter Kategori | Favorit |
+|---|---|
+| ![Kategori](screenshots/3-kategori.png) | ![Favorit](screenshots/4-favorit.png) |
+
+## Video Demo
+
+
+## Cara Menjalankan
+```bash
+git clone https://github.com/Novasf17/kopi-nusantara.git
+cd kopi-nusantara
+flutter pub get
+flutter run -d chrome
+```
