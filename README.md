@@ -1,6 +1,6 @@
 #  Kopi Nusantara
 
-Aplikasi mobile berbasis **Flutter** berupa daftar menu kedai kopi dalam satu halaman (single screen), dibuat untuk memenuhi tugas mata kuliah Pemrograman Mobile.
+Aplikasi mobile berbasis **Flutter** berupa daftar menu kedai kopi dalam satu halaman (single screen), dibuat untuk memenuhi UTS mata kuliah Pemrograman Mobile.
 
 **Nama:** Neng Nova Siti Fathonah
 **NIM:** 23552011455
@@ -21,6 +21,7 @@ Kopi Nusantara menampilkan menu kopi, non-kopi, dan makanan dalam bentuk kartu. 
 - `Image`, `Card/Container` bergaya kartu, `Text`
 
 ## Struktur Kode (Separation of Concerns)
+
 lib/
 ├── main.dart # Titik masuk aplikasi + tema
 ├── models/ # Model data (MenuItem)
