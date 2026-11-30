@@ -33,17 +33,10 @@ lib/
 Menggunakan **Provider** (`ChangeNotifier`) untuk mengelola pencarian, kategori, dan favorit.
 
 ## Screenshot
-| Tampilan Awal | Pencarian |
-|---|---|
-| ![Home](screenshots/1-home.png) | ![Search](screenshots/2-search.png) |
-
-| Filter Kategori | Favorit |
-|---|---|
-| ![Kategori](screenshots/3-kategori.png) | ![Favorit](screenshots/4-favorit.png) |
-
-## Video Demo
-
-
+<img width="248" height="310" alt="Cuplikan layar 2026-11-30 102119" src="https://github.com/user-attachments/assets/0729f23e-3211-4c47-8b7c-4484dd8148a4" />
+<img width="245" height="305" alt="Cuplikan layar 2026-11-30 102220" src="https://github.com/user-attachments/assets/42cbd398-3e41-4889-bb9c-9da4d616449e" />
+<img width="249" height="300" alt="Cuplikan layar 2026-11-30 102203" src="https://github.com/user-attachments/assets/126fd958-796c-48b6-9876-9c92257da4fd" />
+<img width="247" height="305" alt="Cuplikan layar 2026-11-30 102146" src="https://github.com/user-attachments/assets/b647a80f-9cd9-4ef3-a076-3d14bdc4cbc6" />
 ## Cara Menjalankan
 ```bash
 git clone https://github.com/Novasf17/kopi-nusantara.git
